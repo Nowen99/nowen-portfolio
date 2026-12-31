@@ -9,20 +9,18 @@ My work connects customer support, systems administration, and engineering: inve
 ## What you'll find
 
 - Professional experience across enterprise software support and IT operations.
-- Projects exploring self-hosted infrastructure, Linux administration, and workflow automation.
-- Technical skills and certifications with concise coverage summaries.
-- Recommendations from managers and colleagues, with expandable full text.
-- A little about me outside work: Brazilian Jiu-Jitsu, chess, and gaming.
+- A featured Kubernetes troubleshooting lab and historical Active Directory and Microsoft Sentinel learning labs.
+- Visible certifications with concise coverage summaries, plus an expandable list of tools.
+- Existing LinkedIn recommendations displayed directly, with full text available in native disclosures.
+- A service industry background, continued learning in IT, and life outside work: Brazilian Jiu-Jitsu, family, fatherhood, and chess.
 
 ## Built with
 
-Static HTML, CSS, and JavaScript, hosted on Cloudflare Pages. The design uses dark slate surfaces, muted teal accents, DM Sans, and IBM Plex Mono.
+Static HTML, CSS, and JavaScript, hosted on Cloudflare Pages. The design uses off-white and white surfaces, navy text, restrained teal accents, and DM Sans.
 
-- **Typed.js 2.1.0** for the hero typewriter effect.
-- **Lucide 0.468.0** for SVG icons.
 - **BrowserSync** for local development and live reload.
 
-The site has no framework or production build requirement. It includes responsive layouts, keyboard focus styles, a skip link, and reduced-motion support. Fonts and browser libraries load from public CDNs; core page content remains available if those services are unavailable.
+The site has no framework or production build requirement. It includes responsive layouts, keyboard focus styles, a skip link, and reduced-motion support. DM Sans loads from Google Fonts with a local sans-serif fallback. All content, navigation, and native disclosures remain available without external browser libraries.
 
 ## Local development and preview
 
@@ -35,7 +33,7 @@ npm run dev
 
 Open http://localhost:3000 in your browser. BrowserSync watches HTML, CSS, and JavaScript: saving HTML or JavaScript reloads the page, while CSS changes are injected automatically. Keep the terminal running during iteration; press Ctrl+C to stop it. Run `npm ci` on initial setup or after dependencies change, not before every preview.
 
-The preview server binds to localhost only. It does not deploy anything or open a public tunnel. BrowserSync is a development dependency; the production website still requires no Node runtime or build step. Fonts, Typed.js, and Lucide still load from their existing public CDNs.
+The preview server binds to localhost only. It does not deploy anything or open a public tunnel. BrowserSync is a development dependency; the production website still requires no Node runtime or build step. DM Sans loads from Google Fonts; there are no browser JavaScript dependencies.
 
 For visual changes, check desktop and mobile browser layouts, keyboard navigation, and reduced motion before approval. Use browser responsive mode to check narrow screens and the existing 1000px, 760px, and 430px breakpoints.
 
@@ -53,15 +51,18 @@ See [AGENTS.md](AGENTS.md) for the project standards and approval boundaries.
 
 ## Branding and interaction
 
-- Deep slate background: `#0b1219`
-- Mint/teal accent: `#9bdcc9`; secondary teal: `#74aa9c`
-- Headline font: DM Sans; terminal UI: IBM Plex Mono
-- Typed.js 2.1.0 for hero typewriter effect
-- Lucide 0.468.0 for icons
-- Hover-character highlighting on the hero headline
-- Responsive navigation, motion-reduction support, and no framework/build dependencies
+- Off-white background: `#F8F9F7`; white surfaces: `#FFFFFF`
+- Navy text: `#172B3A`; teal accent: `#467D79`; neutral sections: `#E5EBE8`
+- DM Sans with a sans-serif fallback
+- Responsive navigation with keyboard access, Escape to close, and accurate ARIA state
+- A muted blue About section (`#234D65`) and native disclosure for tools and certifications
+- Reduced-motion support, visible keyboard focus, and no framework or production build
 
-Dependencies are loaded from public CDNs. An active internet connection is required for those effects/fonts; the content remains visible if they are unavailable.
+## Resume and content
+
+The resume PDF stays outside the repository and website. The hero and contact sections use email links to request a copy directly. Do not add the private PDF to public site assets without Noah's explicit approval.
+
+Only completed labs and coursework appear in the project grid. Kubernetes, Active Directory, and Microsoft Sentinel retain their existing repository links; CS50 exercises are not part of the portfolio showcase. Recommendations use the existing quotations, names, relationships, and dates from the original site. Excerpts appear directly on the page; longer recommendations include native disclosures for the full text.
 
 ## Project documentation
 
